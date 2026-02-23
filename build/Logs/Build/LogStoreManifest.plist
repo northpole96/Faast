@@ -6,7 +6,7 @@
 	<integer>12</integer>
 	<key>logs</key>
 	<dict>
-		<key>8AC83E83-DD83-4090-BBFD-5C4431EBB24B</key>
+		<key>2A3875EE-A62C-49A2-89ED-4DD1251F20DB</key>
 		<dict>
 			<key>className</key>
 			<string>IDECommandLineBuildLog</string>
@@ -15,13 +15,13 @@
 			<key>domainType</key>
 			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
 			<key>fileName</key>
-			<string>8AC83E83-DD83-4090-BBFD-5C4431EBB24B.xcactivitylog</string>
+			<string>2A3875EE-A62C-49A2-89ED-4DD1251F20DB.xcactivitylog</string>
 			<key>hasPrimaryLog</key>
 			<true/>
 			<key>primaryObservable</key>
 			<dict>
 				<key>highLevelStatus</key>
-				<string>S</string>
+				<string>W</string>
 				<key>totalNumberOfAnalyzerIssues</key>
 				<integer>0</integer>
 				<key>totalNumberOfErrors</key>
@@ -29,7 +29,7 @@
 				<key>totalNumberOfTestFailures</key>
 				<integer>0</integer>
 				<key>totalNumberOfWarnings</key>
-				<integer>0</integer>
+				<integer>1</integer>
 			</dict>
 			<key>schemeIdentifier-containerName</key>
 			<string>Faast project</string>
@@ -40,13 +40,13 @@
 			<key>signature</key>
 			<string>Building project Faast with scheme Faast and configuration Debug</string>
 			<key>timeStartedRecording</key>
-			<real>793565781.32295597</real>
+			<real>793570542.07472205</real>
 			<key>timeStoppedRecording</key>
-			<real>793565800.666453</real>
+			<real>793570546.77535701</real>
 			<key>title</key>
 			<string>Building project Faast with scheme Faast and configuration Debug</string>
 			<key>uniqueIdentifier</key>
-			<string>8AC83E83-DD83-4090-BBFD-5C4431EBB24B</string>
+			<string>2A3875EE-A62C-49A2-89ED-4DD1251F20DB</string>
 		</dict>
 	</dict>
 </dict>

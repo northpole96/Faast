@@ -4,10 +4,50 @@
     "Localizable": [
       {
         "comment": "",
-        "key": "Hello, world!",
+        "key": "ACTIVE FAST",
         "location": {
-          "startingColumn": 18,
-          "startingLine": 16
+          "startingColumn": 34,
+          "startingLine": 151
+        }
+      },
+      {
+        "comment": "",
+        "key": "METABOLIC STATE",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "FASTING ACTIVE",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 215
+        }
+      },
+      {
+        "comment": "",
+        "key": "START FASTING",
+        "location": {
+          "startingColumn": 65,
+          "startingLine": 215
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld%%",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 245
+        }
+      },
+      {
+        "comment": "",
+        "key": "MANUAL SCRUBBER",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 241
         }
       }
     ]
