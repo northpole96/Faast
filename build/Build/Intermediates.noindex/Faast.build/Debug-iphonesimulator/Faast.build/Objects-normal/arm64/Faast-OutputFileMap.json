@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/Faast-primary.dia",
+    "emit-module-dependencies" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/Faast-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/Faast-primary-emit-module.dia",
+    "pch" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/Faast-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/Faast-primary.swiftdeps"
+  },
+  "/Users/v8/Documents/Xcode Active Projects/Faast/Faast/ContentView.swift" : {
+    "const-values" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/v8/Documents/Xcode Active Projects/Faast/Faast/FaastApp.swift" : {
+    "const-values" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/FaastApp.swiftconstvalues",
+    "dependencies" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/FaastApp.d",
+    "diagnostics" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/FaastApp.dia",
+    "index-unit-output-path" : "/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/FaastApp.o",
+    "llvm-bc" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/FaastApp.bc",
+    "object" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/FaastApp.o",
+    "swift-dependencies" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/FaastApp.swiftdeps",
+    "swiftmodule" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/FaastApp~partial.swiftmodule"
+  },
+  "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/v8/Documents/Xcode Active Projects/Faast/build/Build/Intermediates.noindex/Faast.build/Debug-iphonesimulator/Faast.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}
